@@ -1,0 +1,18 @@
+{
+  "strategy": "no_text: LM alone; complete/no_audio/no_visual: (LM + HH) / 2",
+  "chsims_mean_mf1": {
+    "lm_orig": 0.5472,
+    "e0": 0.5964,
+    "hh_routing": 0.5912
+  },
+  "mcnemar": {
+    "hh_routing_vs_e0": {
+      "p": 0.0081,
+      "hh_only_right": 43,
+      "e0_only_right": 21
+    },
+    "hh_routing_vs_lm": {
+      "p": 0.0
+    }
+  }
+}

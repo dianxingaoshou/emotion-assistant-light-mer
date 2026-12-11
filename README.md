@@ -2,6 +2,8 @@
 
 [本地启动、Light-MER、模型目录与实验索引](docs/PROJECT_OPERATIONS_ZH.md)
 
+[MER2023 四条件准确率、精确率与选型规则](docs/MER2023_EVALUATION_ZH.md) · [CH-SIMS v2／CMMA 融合实验与消融](docs/CHSIMS_FUSION_REPORT.md)
+
 这个仓库保存了当前桌面组合识别版本和实验源码。默认整段模式为 Light-MER＋旧教师＋固定中性保护。下载的模型权重、训练媒体、个人会话、凭据和运行目录单独保存在工作电脑。新克隆需按运行说明准备 CUDA 环境与模型资产。源代码可直接从本仓库根目录启动。
 
 一个在个人电脑上运行的情感分析与自主调节助手。它从摄像头、麦克风、本地文件或手动输入中分析表达线索，允许用户核对“谁在什么时间表达了什么”。用户决定是否需要帮助、选择哪种活动，再用即时和稍后自评记录体验。[中文研究依据与实测](docs/RESEARCH_RATIONALE_ZH.md) · [研究问题与验证](docs/AI_ASSISTANT_STUDY.md) · [中期报告](docs/MIDTERM_REPORT.md) · [项目进展](docs/PROJECT_PROGRESS.md)

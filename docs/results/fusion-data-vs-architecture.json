@@ -1,0 +1,109 @@
+{
+  "A  merged数据 + all架构": {
+    "train_file": "train-merged-clean.jsonl",
+    "blocks": [
+      "audio",
+      "visual",
+      "text",
+      "fused"
+    ],
+    "C": 0.002,
+    "consistency_weight": 0.2,
+    "dev_cell_mean_macro_f1": 0.46225193293691746,
+    "test": {
+      "chsims": {
+        "acc": 0.5625,
+        "mf1": 0.5283527426407325,
+        "per_cond_mf1": {
+          "complete": 0.5344,
+          "no_audio": 0.5447,
+          "no_text": 0.4911,
+          "no_visual": 0.5432
+        }
+      },
+      "cmma": {
+        "acc": 0.4027777777777778,
+        "mf1": 0.3949407823745655,
+        "per_cond_mf1": {
+          "complete": 0.3889,
+          "no_audio": 0.4538,
+          "no_text": 0.3619,
+          "no_visual": 0.3753
+        }
+      }
+    },
+    "train_rows": 1532,
+    "train_clips": 383
+  },
+  "B  原始数据   + all架构": {
+    "train_file": "train-for-isolation-ORIG.jsonl",
+    "blocks": [
+      "audio",
+      "visual",
+      "text",
+      "fused"
+    ],
+    "C": 0.002,
+    "consistency_weight": 0.0,
+    "dev_cell_mean_macro_f1": 0.43281824313171063,
+    "test": {
+      "chsims": {
+        "acc": 0.58203125,
+        "mf1": 0.547235880507507,
+        "per_cond_mf1": {
+          "complete": 0.5793,
+          "no_audio": 0.4961,
+          "no_text": 0.5599,
+          "no_visual": 0.5536
+        }
+      },
+      "cmma": {
+        "acc": 0.4236111111111111,
+        "mf1": 0.41569189667015755,
+        "per_cond_mf1": {
+          "complete": 0.4173,
+          "no_audio": 0.3945,
+          "no_text": 0.393,
+          "no_visual": 0.4581
+        }
+      }
+    },
+    "train_rows": 1248,
+    "train_clips": 312
+  },
+  "C  merged数据 + unimodal": {
+    "train_file": "train-merged-clean.jsonl",
+    "blocks": [
+      "audio",
+      "visual",
+      "text"
+    ],
+    "C": 0.002,
+    "consistency_weight": 0.0,
+    "dev_cell_mean_macro_f1": 0.4705765639589169,
+    "test": {
+      "chsims": {
+        "acc": 0.4140625,
+        "mf1": 0.39756213345926583,
+        "per_cond_mf1": {
+          "complete": 0.4148,
+          "no_audio": 0.3948,
+          "no_text": 0.3199,
+          "no_visual": 0.4607
+        }
+      },
+      "cmma": {
+        "acc": 0.4513888888888889,
+        "mf1": 0.4483103008103008,
+        "per_cond_mf1": {
+          "complete": 0.4955,
+          "no_audio": 0.4101,
+          "no_text": 0.4412,
+          "no_visual": 0.4464
+        }
+      }
+    },
+    "train_rows": 1532,
+    "train_clips": 383
+  }
+}

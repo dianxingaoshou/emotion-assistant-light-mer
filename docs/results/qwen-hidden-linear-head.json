@@ -1,0 +1,48 @@
+{
+  "method": "qwen-hidden-linear-head",
+  "description": "提取 Qwen2.5-Omni-3B 最后层隐状态（2048-dim），训练 LogisticRegression(2048->3)，用隐状态头替换旧 Qwen softmax 分数参与 E3 熵加权融合",
+  "best_C": 0.01,
+  "train_set": {
+    "n_clips": 156,
+    "dev_macro_f1_on_training": 1.0
+  },
+  "dev_set": {
+    "n_clips": 47,
+    "mf1_head_only": 0.4097,
+    "mf1_hidden_head_e3_fusion": 0.4955,
+    "mf1_e3_baseline": 0.4169,
+    "delta_vs_e3": 0.0786,
+    "mcnemar_p": 0.0039
+  },
+  "test_set": {
+    "n_clips": 24,
+    "conditions": 4,
+    "mf1_head_only": 0.4356,
+    "mf1_hidden_head_e3_fusion": 0.6677,
+    "mf1_e3_baseline_approx": 0.6216,
+    "delta_vs_e3": 0.0461,
+    "mcnemar_p": 0.1796,
+    "per_condition": {
+      "chsims/complete": {
+        "e3_ref": 0.6294,
+        "new": 0.6462,
+        "delta": 0.0168
+      },
+      "chsims/no_audio": {
+        "e3_ref": 0.5592,
+        "new": 0.6296,
+        "delta": 0.0704
+      },
+      "chsims/no_text": {
+        "e3_ref": 0.6592,
+        "new": 0.6952,
+        "delta": 0.036
+      },
+      "chsims/no_visual": {
+        "e3_ref": 0.6387,
+        "new": 0.6998,
+        "delta": 0.0611
+      }
+    }
+  }
+}
