@@ -35,6 +35,8 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\setup.ps1
 
 ## 2. 桌面接入了什么
 
+桌面已部署入口、未接入的候选和历史验证结果见 [算法总表](ALGORITHM_INVENTORY.md)。
+
 | 路径 | 运行组成 |
 |---|---|
 | 实时观察 | OpenCV/YuNet 定位人脸，EmotiEffLib 表情分类，Silero VAD 切语音，Emotion2Vec 输出声学线索。允许转写时使用 SenseVoiceSmall。会话按共同时间轴合并有效证据，质量不足时可暂缓 |

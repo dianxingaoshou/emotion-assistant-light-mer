@@ -2,7 +2,7 @@
 
 [本地启动、Light-MER、模型目录与实验索引](docs/PROJECT_OPERATIONS_ZH.md)
 
-[MER2023 四条件准确率、精确率与选型规则](docs/MER2023_EVALUATION_ZH.md) · [CH-SIMS v2／CMMA 融合实验与消融](docs/CHSIMS_FUSION_REPORT.md)
+[算法总表与评测链接](docs/ALGORITHM_INVENTORY.md) · [MER2023 四条件准确率、精确率与选型规则](docs/MER2023_EVALUATION_ZH.md) · [CH-SIMS v2／CMMA 融合实验与消融](docs/CHSIMS_FUSION_REPORT.md)
 
 这个仓库保存了当前桌面组合识别版本和实验源码。默认整段模式为 Light-MER＋旧教师＋固定中性保护。下载的模型权重、训练媒体、个人会话、凭据和运行目录单独保存在工作电脑。新克隆需按运行说明准备 CUDA 环境与模型资产。源代码可直接从本仓库根目录启动。
 
